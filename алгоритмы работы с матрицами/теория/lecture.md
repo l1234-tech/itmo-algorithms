@@ -1,0 +1,1 @@
+[Открыть лекцию в Google Drive](https://drive.google.com/file/d/1QrHfG97jT5RwBzsGJ547MSNbb6VFRVg_/view?usp=sharing)
